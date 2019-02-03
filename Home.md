@@ -1,5 +1,5 @@
 Welcome to the food-detector wiki!
-This is from my 2016 or earlier extract found on the [Ardunio Project Hub](https://create.arduino.cc/projecthub/crispylel/food-detector-6178cc) website.
+This is from my 2016 or earlier extract found on the [Arduino Project Hub](https://create.arduino.cc/projecthub/crispylel/food-detector-6178cc) website.
 
 # Concept
 Different fruits (let's take that as food for now) may have different resistances, which might depend on the sugar content, water levels, nutrients etc. This makes it easier to identify the food using basic voltage-divider circuit and a bit of a code. So we gonna make a simple probe by using two metal rods separated by an insulator and connect it to a voltage-divider circuit. The Arduino analog input is going to be used to find the analog value (resistance in most cases) we are getting out of the circuit.
@@ -12,7 +12,7 @@ Here is the list of items required for this project:
 * 10KOhm resistor
 * Two rods with insulator, check picture in circuit setup
 * Breadboard
-* Apple and your fruit to your liking
+* Apple or any fruit to your liking
 
 ## Circuit Setup
 ![](https://hackster.imgix.net/uploads/image/file/163768/FFXJ85NI7XR727P.LARGE.jpg)
